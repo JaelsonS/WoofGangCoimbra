@@ -36,20 +36,13 @@ export const INSTITUTIONAL =
   "Empresa dedicada à revenda e comercialização de produtos agrícolas, ferragens, ferramentas e nutrição animal.";
 
 export const IMAGES = {
-  aboutA:
-    "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=70&fm=jpg",
-  aboutB:
-    "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=600&q=70&fm=jpg",
-  nutrition:
-    "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=800&q=70&fm=jpg",
-  agriculture:
-    "https://images.unsplash.com/photo-1500937386664-56d1dfef3850?auto=format&fit=crop&w=800&q=70&fm=jpg",
-  hardware:
-    "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=70&fm=jpg",
-  tools:
-    "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=70&fm=jpg",
-  cta:
-    "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=1200&q=70&fm=jpg",
+  aboutA: "/images/hero.jpg",
+  aboutB: "/images/about-campo.jpg",
+  nutrition: "/images/nutricao.jpg",
+  agriculture: "/images/agricultura.jpg",
+  hardware: "/images/ferragens.jpg",
+  tools: "/images/ferramentas.jpg",
+  cta: "/images/cta.jpg",
 };
 
 export const CATEGORIES = [
